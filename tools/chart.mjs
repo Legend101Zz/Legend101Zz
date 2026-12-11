@@ -100,8 +100,16 @@ const perYear = years.map((y) => {
 });
 const allTime = perYear.reduce((n, y) => n + y.total, 0);
 
-let best = 0, run = 0, cur = 0;
-for (const d of rollDays) { if (d.contributionCount > 0) { run++; best = Math.max(best, run); } else run = 0; }
+// The record streak is a lifetime figure, so measure it over every year we
+// fetched, not just the rolling window - a streak that started before the
+// window opened still counts.
+let best = 0, run = 0;
+for (const y of years) {
+  const days = u[`y${y}`].contributionCalendar.weeks.flatMap((w) => w.contributionDays.map((d) => d.contributionCount));
+  for (const n of days) { if (n > 0) { run++; best = Math.max(best, run); } else run = 0; }
+}
+
+let cur = 0;
 for (let i = rollDays.length - 1; i >= 0; i--) {
   if (rollDays[i].contributionCount > 0) cur++;
   else if (i !== rollDays.length - 1) break;
