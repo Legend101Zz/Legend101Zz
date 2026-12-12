@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 104" width="880" height="104" role="img" aria-label="daily streak: 1758 days active since 2022-02-19, longest streak 1758 days">
+  <rect width="880" height="104" rx="8" fill="#16202F"/>
+  <rect x="3" y="3" width="874" height="98" rx="6" fill="none" stroke="#F7CE6D" stroke-width="1" opacity=".25"/>
+  <line x1="293" y1="18" x2="293" y2="86" stroke="#F7CE6D" stroke-width="1" opacity=".18"/>
+  <line x1="586" y1="18" x2="586" y2="86" stroke="#F7CE6D" stroke-width="1" opacity=".18"/>
+
+  <!-- Left: Current Daily Streak -->
+  <circle cx="84" cy="28" r="4" fill="#DF5C3A">
+    <animate attributeName="opacity" values=".35;1;.35" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="154" y="31" text-anchor="middle" font-size="10" fill="#F7CE6D" opacity=".75" letter-spacing="1.4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">DAILY STREAK</text>
+  <text x="146" y="65" text-anchor="middle" font-size="28" font-weight="700" fill="#F7CE6D" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">1,758d</text>
+  <text x="146" y="85" text-anchor="middle" font-size="11" fill="#F1EADB" opacity=".72" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">since Feb 19, 2022 · 37 today</text>
+
+  <!-- Center: Longest Streak -->
+  <text x="440" y="31" text-anchor="middle" font-size="10" fill="#F7CE6D" opacity=".75" letter-spacing="1.4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">LONGEST STREAK</text>
+  <text x="440" y="65" text-anchor="middle" font-size="28" font-weight="700" fill="#F1EADB" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">1,758d</text>
+  <text x="440" y="85" text-anchor="middle" font-size="11" fill="#F1EADB" opacity=".72" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">Feb 19, 2022 → Dec 12, 2026</text>
+
+  <!-- Right: Rolling Year & Peak Day -->
+  <text x="733" y="31" text-anchor="middle" font-size="10" fill="#F7CE6D" opacity=".75" letter-spacing="1.4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">LAST 365 DAYS</text>
+  <text x="733" y="65" text-anchor="middle" font-size="28" font-weight="700" fill="#58D6D8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">7,738</text>
+  <text x="733" y="85" text-anchor="middle" font-size="11" fill="#F1EADB" opacity=".72" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">peak 409 on Sep 26, 2026</text>
+</svg>

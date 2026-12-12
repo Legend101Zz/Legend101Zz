@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 112" width="920" height="112" role="img" aria-label="A 3D-shaded computer bug crawling across a perspective terminal floor and eating a line of text">
+  <defs>
+    <!-- Perspective CRT floor gradient -->
+    <linearGradient id="bg3d" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111926"/>
+      <stop offset="65%" stop-color="#16202F"/>
+      <stop offset="100%" stop-color="#1E2C40"/>
+    </linearGradient>
+    <!-- 3D domed coral carapace with specular highlight -->
+    <radialGradient id="shell3d" cx="35%" cy="28%" r="65%">
+      <stop offset="0%" stop-color="#FF9A7B"/>
+      <stop offset="35%" stop-color="#DF5C3A"/>
+      <stop offset="80%" stop-color="#9A2E16"/>
+      <stop offset="100%" stop-color="#5B180B"/>
+    </radialGradient>
+    <!-- 3D metallic amber head -->
+    <radialGradient id="head3d" cx="35%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#FFF2C2"/>
+      <stop offset="45%" stop-color="#F7CE6D"/>
+      <stop offset="100%" stop-color="#A67418"/>
+    </radialGradient>
+    <!-- Soft ground shadow under bug -->
+    <radialGradient id="bugShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Uneaten text clip -->
+    <clipPath id="uneaten3d">
+      <rect x="44" y="0" width="840" height="112">
+        <animate attributeName="x" values="44;44;812;812;44" keyTimes="0;0.07;0.82;0.94;1" dur="15s" repeatCount="indefinite"/>
+        <animate attributeName="width" values="840;840;72;72;840" keyTimes="0;0.07;0.82;0.94;1" dur="15s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <!-- Eaten crumb trail clip -->
+    <clipPath id="eaten3d">
+      <rect x="44" y="0" width="0" height="112">
+        <animate attributeName="width" values="0;0;768;768;0" keyTimes="0;0.07;0.82;0.94;1" dur="15s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <!-- 3D CRT Stage -->
+  <rect width="920" height="112" rx="10" fill="url(#bg3d)"/>
+  <rect x="3" y="3" width="914" height="106" rx="8" fill="none" stroke="#F7CE6D" stroke-width="1" opacity=".25"/>
+
+  <!-- Subtle 3D perspective floor grid -->
+  <g stroke="#177C80" stroke-width="0.7" opacity=".22">
+    <line x1="0" y1="78" x2="920" y2="78"/>
+    <line x1="0" y1="92" x2="920" y2="92"/>
+    <line x1="0" y1="106" x2="920" y2="106"/>
+    <line x1="120" y1="78" x2="70" y2="112"/>
+    <line x1="260" y1="78" x2="230" y2="112"/>
+    <line x1="400" y1="78" x2="390" y2="112"/>
+    <line x1="540" y1="78" x2="550" y2="112"/>
+    <line x1="680" y1="78" x2="710" y2="112"/>
+    <line x1="820" y1="78" x2="870" y2="112"/>
+  </g>
+
+  <!-- Scattered 0/1 bit crumbs left on floor behind the bug -->
+  <g clip-path="url(#eaten3d)" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#5C6A82" opacity=".55">
+    <text x="52" y="72">0  .  1   0 .  . 1   . 0  1 .   0 .  . 1  . 0   . 1  0 .  .  1 . 0   . 1 .  0  . 1 .  0  1 .</text>
+  </g>
+
+  <!-- 3D extruded line of text being eaten -->
+  <g clip-path="url(#uneaten3d)" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16" font-weight="600">
+    <!-- Extruded shadow layer -->
+    <text x="54" y="64" fill="#090D14" opacity=".85">$ echo "a small bug is crawling through this readme..."</text>
+    <!-- Main bright phosphor text -->
+    <text x="52" y="61" fill="#F7CE6D">
+      <tspan fill="#177C80">$</tspan> echo "a small bug is crawling through this readme..."
+    </text>
+  </g>
+
+  <!-- 3D Computer Bug (moves smoothly across text, with cast shadow + articulated legs + chomping sparks) -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="10,24;10,24;778,24;778,24;10,24" keyTimes="0;0.07;0.82;0.94;1" dur="15s" repeatCount="indefinite"/>
+
+    <!-- Projected ground shadow (gives 3D height) -->
+    <ellipse cx="32" cy="54" rx="26" ry="7.5" fill="url(#bugShadow)"/>
+
+    <!-- Far-side legs (darker, behind body for depth) -->
+    <g stroke="#7C2612" stroke-width="2.2" stroke-linecap="round" fill="none">
+      <path d="M18 30 L12 18 L6 24">
+        <animateTransform attributeName="transform" type="rotate" values="-8 18 30;8 18 30;-8 18 30" dur="0.34s" repeatCount="indefinite"/>
+      </path>
+      <path d="M29 28 L28 16 L24 22">
+        <animateTransform attributeName="transform" type="rotate" values="8 29 28;-8 29 28;8 29 28" dur="0.34s" repeatCount="indefinite"/>
+      </path>
+      <path d="M40 30 L45 18 L50 24">
+        <animateTransform attributeName="transform" type="rotate" values="-8 40 30;8 40 30;-8 40 30" dur="0.34s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- 3D Body bobbing as it walks -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0;0,-2;0,0;0,-1.5;0,0" dur="0.34s" repeatCount="indefinite"/>
+
+      <!-- Underbelly rim -->
+      <ellipse cx="29" cy="40" rx="20" ry="9" fill="#2A110A"/>
+      <!-- 3D Domed Carapace -->
+      <ellipse cx="28" cy="34" rx="21" ry="13" fill="url(#shell3d)" stroke="#3D1208" stroke-width="1.2"/>
+      <!-- Wing seam curve -->
+      <path d="M9 34 Q28 29 47 34" fill="none" stroke="#3D1208" stroke-width="1.3" opacity=".8"/>
+      <!-- Glossy 3D specular highlight on shell -->
+      <ellipse cx="22" cy="27" rx="9" ry="3.2" fill="#FFFFFF" opacity=".32" transform="rotate(-10 22 27)"/>
+      <!-- Phosphor circuit spots on carapace -->
+      <circle cx="20" cy="37" r="2" fill="#F7CE6D" opacity=".9"/>
+      <circle cx="33" cy="36" r="2.2" fill="#F7CE6D" opacity=".85"/>
+      <circle cx="27" cy="29" r="1.4" fill="#F7CE6D" opacity=".75"/>
+
+      <!-- 3D Metallic Head -->
+      <circle cx="49" cy="35" r="9.5" fill="url(#head3d)" stroke="#5E400A" stroke-width="1.1"/>
+      <ellipse cx="47" cy="30" rx="4" ry="2" fill="#FFFFFF" opacity=".38"/>
+      <!-- Glowing compound eyes -->
+      <ellipse cx="53.5" cy="31.5" rx="2.4" ry="2.8" fill="#16202F"/>
+      <circle cx="54.2" cy="30.6" r="0.9" fill="#58D6D8"/>
+      <ellipse cx="53.5" cy="38.5" rx="2.4" ry="2.6" fill="#16202F"/>
+      <circle cx="54.2" cy="37.8" r="0.9" fill="#58D6D8"/>
+
+      <!-- Antennae -->
+      <path d="M54 27 Q62 18 68 20" fill="none" stroke="#F7CE6D" stroke-width="1.4" stroke-linecap="round">
+        <animate attributeName="d" values="M54 27 Q62 18 68 20;M54 27 Q63 22 69 24;M54 27 Q62 18 68 20" dur="0.8s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="68" cy="20" r="1.5" fill="#DF5C3A"/>
+
+      <!-- Chomping 3D Mandibles -->
+      <path d="M57 32 L67 27 L63 34 Z" fill="#F7CE6D" stroke="#5E400A" stroke-width="0.9">
+        <animateTransform attributeName="transform" type="rotate" values="0 57 33;16 57 33;0 57 33" dur="0.28s" repeatCount="indefinite"/>
+      </path>
+      <path d="M57 38 L67 43 L63 36 Z" fill="#D49B2A" stroke="#5E400A" stroke-width="0.9">
+        <animateTransform attributeName="transform" type="rotate" values="0 57 37;-16 57 37;0 57 37" dur="0.28s" repeatCount="indefinite"/>
+      </path>
+
+      <!-- Tiny glowing bit-sparks popping off the bite -->
+      <circle cx="66" cy="34" r="1.8" fill="#F7CE6D">
+        <animate attributeName="cy" values="34;18;34" dur="0.55s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.95;0;0.95" dur="0.55s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="70" cy="37" r="1.4" fill="#DF5C3A">
+        <animate attributeName="cy" values="37;23;37" dur="0.45s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.9;0;0.9" dur="0.45s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Near-side articulated legs (brighter, overlapping body for 3D depth) -->
+    <g stroke="#DF5C3A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M16 40 L10 51 L4 53">
+        <animateTransform attributeName="transform" type="rotate" values="10 16 40;-10 16 40;10 16 40" dur="0.34s" repeatCount="indefinite"/>
+      </path>
+      <path d="M28 42 L26 53 L22 55">
+        <animateTransform attributeName="transform" type="rotate" values="-10 28 42;10 28 42;-10 28 42" dur="0.34s" repeatCount="indefinite"/>
+      </path>
+      <path d="M40 40 L45 51 L51 53">
+        <animateTransform attributeName="transform" type="rotate" values="10 40 40;-10 40 40;10 40 40" dur="0.34s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+
+  <text x="902" y="100" text-anchor="end" fill="#F7CE6D" opacity=".5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10">bug3d.exe</text>
+</svg>

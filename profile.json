@@ -1,0 +1,275 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Mrigesh Thakur",
+    "label": "Software Engineer II @ Walmart Global Tech · ML Research Systems & Rust Builder · 3x OSS Fellow",
+    "email": "mrigeshthakur11@gmail.com",
+    "url": "https://comreton.vercel.app",
+    "summary": "Software Engineer II at Walmart Global Tech, ML research-systems builder, and 3x consecutive global open-source fellow (Meta XROS '23, Summer of Bitcoin '24, GSoC '25) with a B.Tech in Mathematics & Scientific Computing (9.18 GPA, NIT Hamirpur). Works at the two edges of the AI stack — kernels, in-memory JIT compute, and decentralized inference below; verifiable ML research and agent loops above. Author of Eidos (+ 4-pilot empirical paper), solo Cling/cppyy JIT contributor to Brian2 (+5,740 LOC), #2 human contributor to Unchained Caravan (31 merged PRs), Walmart Sparkathon #1 of 10,000+ teams, and builder of 9 startups/products including Appy (robotic apple harvester, Best Paper ABHIGYA '23) and NITH-Portal (4,000+ students).",
+    "location": {
+      "city": "Bangalore",
+      "region": "Karnataka",
+      "countryCode": "IN",
+      "timezone": "Asia/Kolkata"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "Legend101Zz",
+        "url": "https://github.com/Legend101Zz"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "mrigesh-thakur-11new",
+        "url": "https://www.linkedin.com/in/mrigesh-thakur-11new"
+      },
+      {
+        "network": "X",
+        "username": "mrigesh_thakur",
+        "url": "https://x.com/mrigesh_thakur"
+      },
+      {
+        "network": "Portfolio",
+        "username": "comreton",
+        "url": "https://comreton.vercel.app"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Walmart Global Tech",
+      "position": "Software Engineer II",
+      "startDate": "2025-08",
+      "summary": "Distributed last-mile delivery incident platform (Fixit LMD) and production MCP agentic AI tooling.",
+      "highlights": [
+        "Build Fixit LMD using Java, Spring Boot, Event Sourcing, CQRS, Apache Kafka, and Azure Cosmos DB.",
+        "Designed an MCP-based agentic AI ticket-summary feature for operational workflows.",
+        "Shipped the ACH Reset integration with Walmart's DrEAM remittance engine."
+      ]
+    },
+    {
+      "name": "Walmart",
+      "position": "Data Science Intern (Pre-Placement Offer)",
+      "startDate": "2024-05",
+      "endDate": "2024-08",
+      "summary": "Applied ML delivery-date prediction for Walmart Mexico (5M+ users).",
+      "highlights": [
+        "Built LightGBM delivery-date prediction model with custom asymmetric loss prioritizing on-time arrival across 5M+ users.",
+        "Entered via 1st place out of 10,000+ teams at Walmart Sparkathon 2023; converted to full-time PPO."
+      ]
+    },
+    {
+      "name": "Fanisko",
+      "position": "XR Developer (Meta XR Open Source Fellow)",
+      "startDate": "2023-05",
+      "endDate": "2024-01",
+      "summary": "Real-time WebAR sports visualization deployed at global World Cup scale.",
+      "highlights": [
+        "Built an AR cricket wagon wheel in three.js and Zappar WebAR inside the ICC app at the 2023 Men's Cricket World Cup (4M+ fans).",
+        "Won ICC x Nium 'Next In' global hackathon out of 9,550+ teams."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "name": "Eidos: A Research Harness That Lets an AI Agent Train Better Models, and Prove It",
+      "publisher": "Technical Report / Open-Source Research Artifact",
+      "releaseDate": "2026",
+      "url": "https://github.com/Legend101Zz/Eidos/blob/main/docs/paper/Eidos-paper.pdf",
+      "summary": "Four-pilot empirical study of verifiable autonomous ML experimentation with pre-registered charters, held-out confirmation, and independent grading (20/24 verified improvements, 0 crashes in Pilot 4; transparent confidence intervals and failure analysis)."
+    },
+    {
+      "name": "Appy: Robotic Apple Harvester with Image-Based Grading",
+      "publisher": "ABHIGYA 2023 (Best Research Paper)",
+      "releaseDate": "2023",
+      "summary": "Physical robotic apple harvester designed for mountainous Himachal Pradesh orchards (IoT sensors, CV fruit grading, gentle shaking mechanism); awarded Best Research Paper and a $5,000 HP CM-Startup grant."
+    }
+  ],
+  "openSource": [
+    {
+      "project": "Brian2 (INCF)",
+      "role": "Google Summer of Code 2025 Fellow & Contributor (Solo JIT Backend)",
+      "period": "2025 – present",
+      "url": "https://github.com/brian-team/brian2/pull/1769",
+      "highlights": [
+        "Replaced Ahead-of-Time Cython compilation bottlenecks (15–40s external g++/clang loops) with true in-memory JIT via Cling + cppyy.",
+        "Preserved direct Python-to-C++ memory sharing for dynamic arrays and spike queues; 7 merged PRs; flagship PR #1769 (+5,740 LOC)."
+      ]
+    },
+    {
+      "project": "Caravan (Unchained)",
+      "role": "Maintainer (Summer of Bitcoin 2024 Fellow)",
+      "period": "2024 – 2026",
+      "url": "https://github.com/unchained-capital/caravan/pulls?q=is%3Apr+author%3ALegend101Zz+is%3Amerged",
+      "highlights": [
+        "Built the Bitcoin multisig fee-bumping package (RBF / CPFP).",
+        "31 merged PRs, #2 human contributor on the repository."
+      ]
+    },
+    {
+      "project": "Caravan-X",
+      "role": "Creator",
+      "period": "2025",
+      "url": "https://github.com/Legend101Zz/CaravanX",
+      "highlights": [
+        "CLI for resettable Bitcoin regtest environments with PSBT support; 900+ npm downloads."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Eidos",
+      "url": "https://github.com/Legend101Zz/Eidos",
+      "paperUrl": "https://github.com/Legend101Zz/Eidos/blob/main/docs/paper/Eidos-paper.pdf",
+      "status": "v1.1.0",
+      "category": "current",
+      "stack": ["Python", "PostgreSQL", "Temporal", "MCP", "ML Evaluation"],
+      "description": "Verifiable autonomous ML research harness enforcing pre-registered charters, held-out confirmation, a receipt ledger, and an independent assessor (20/24 verified improvements, 0 crashes in Pilot 4)."
+    },
+    {
+      "name": "Combraton",
+      "url": "https://github.com/Combraton",
+      "status": "v0.1.0",
+      "category": "current",
+      "stack": ["Rust", "Python", "Agent Protocols"],
+      "description": "Human-steered spatial control plane for agentic software work (PIO execution/recovery, CBR evidence-backed memory, protocol conformance fixtures, benchmarks)."
+    },
+    {
+      "name": "X-trace",
+      "url": "https://github.com/Legend101Zz/X-trace",
+      "status": "v0.0.1",
+      "category": "current",
+      "stack": ["Rust", "Java", "Node.js", "Observability"],
+      "description": "Local, privacy-first HTTP execution recorder for Java and Node.js backends — step through real request code paths without breakpoints or log spam."
+    },
+    {
+      "name": "PaperTree",
+      "url": "https://github.com/Legend101Zz/PaperTree",
+      "status": "daily",
+      "category": "current",
+      "stack": ["TypeScript", "AI"],
+      "description": "Infinite-canvas research paper reader with AI explanations and highlighting."
+    },
+    {
+      "name": "PanelSummary",
+      "url": "https://github.com/Legend101Zz/PanelSummary",
+      "status": "building",
+      "category": "current",
+      "stack": ["TypeScript", "PDF", "LLM"],
+      "description": "Turns dense PDFs and textbooks into swipeable manga panels and bite-sized lesson reels."
+    },
+    {
+      "name": "0 → frontier-lab (llm-scratch-course)",
+      "url": "https://github.com/Legend101Zz/llm-scratch-course",
+      "status": "learning",
+      "category": "current",
+      "stack": ["Rust (std only)", "PyTorch", "JAX"],
+      "description": "Public build log measured in falsifiable capability claims: pure-Rust strided tensor, cache-blocked matmul, autograd, and GPT-2 124M logit parity through PyTorch/LoRA and JAX scaling."
+    },
+    {
+      "name": "NITH-Portal",
+      "status": "shipped",
+      "category": "venture",
+      "stack": ["Flutter", "Biometrics", "Identity Systems"],
+      "description": "End-to-end digital outpass and attendance infrastructure serving 4,000+ students and saving ~500 admin hours/year."
+    },
+    {
+      "name": "Appy",
+      "status": "shipped",
+      "category": "venture",
+      "stack": ["IoT", "Computer Vision", "Robotics"],
+      "description": "Physical apple-harvesting robot for mountainous Himachal Pradesh orchards ($5,000 HP CM-Startup grant; Best Research Paper, ABHIGYA 2023)."
+    },
+    {
+      "name": "KnowScroll",
+      "url": "https://github.com/Legend101Zz/Knowscroll-v2",
+      "status": "live",
+      "category": "venture",
+      "stack": ["TypeScript", "Next.js", "LLM"],
+      "description": "Educational reel feed composed by LLMs from cited sources; v1 won $7,500 at Sonic DeFAI Hackathon."
+    },
+    {
+      "name": "Agent-orchestra",
+      "url": "https://github.com/Legend101Zz/Agent-orchestra",
+      "status": "active",
+      "category": "devtools",
+      "stack": ["Rust", "CLI", "LLM Orchestration"],
+      "description": "Developer tool: frontier conductor + bench of lower-cost worker models in one terminal with task delegation and quota pooling."
+    },
+    {
+      "name": "Rodhak",
+      "url": "https://www.dndrodhak.in",
+      "status": "live",
+      "category": "venture",
+      "stack": ["Node.js", "GPS"],
+      "description": "Live GPS tracking platform for Himachal Pradesh government buses."
+    },
+    {
+      "name": "ANHER",
+      "url": "https://anher.in",
+      "status": "live",
+      "category": "venture",
+      "stack": ["Next.js", "Express", "PostgreSQL", "Razorpay"],
+      "description": "Live made-to-measure curtain e-commerce platform."
+    }
+  ],
+  "education": [
+    {
+      "institution": "National Institute of Technology, Hamirpur",
+      "area": "Mathematics and Scientific Computing",
+      "studyType": "B.Tech",
+      "startDate": "2021",
+      "endDate": "2025",
+      "score": "9.18"
+    }
+  ],
+  "awards": [
+    { "title": "Walmart Sparkathon — 1st of 10,000+ teams", "date": "2023", "awarder": "Walmart Global Tech" },
+    { "title": "ICC x Nium Next In Global Hackathon — 1st of 9,550+ teams (with Fanisko)", "date": "2023", "awarder": "ICC / Nium" },
+    { "title": "Euclid Aurora Hackathon Winner ($10,000)", "date": "2024", "awarder": "Euclid" },
+    { "title": "Sonic DeFAI Hackathon Winner ($7,500)", "date": "2025", "awarder": "Sonic" },
+    { "title": "Archway Hackathon Winner ($5,000)", "date": "2024", "awarder": "Archway" },
+    { "title": "Andromeda Hackathon Winner ($2,000)", "date": "2024", "awarder": "Andromeda" },
+    { "title": "Findoc Algo-Ninja Runner-Up ($2,000)", "date": "2023", "awarder": "Findoc" },
+    { "title": "HP CM-Startup Grant ($5,000) & Best Research Paper (Appy)", "date": "2023", "awarder": "ABHIGYA / Himachal Pradesh" },
+    { "title": "Meta XR Open Source Fellowship ($5,000)", "date": "2023", "awarder": "Meta" },
+    { "title": "Summer of Bitcoin Fellowship ($3,000 in BTC)", "date": "2024", "awarder": "Summer of Bitcoin" },
+    { "title": "Google Summer of Code Fellowship ($3,000)", "date": "2025", "awarder": "Google / INCF" }
+  ],
+  "skills": [
+    { "name": "ML Research & Scientific Computing", "keywords": ["PyTorch", "JAX", "LightGBM", "NumPy", "Brian2", "cppyy", "Cling JIT", "Cython", "Evaluation Harnesses", "Pre-Registration / Held-Out Confirmation", "From-Scratch Rust Tensors & Matmul", "Decentralized Inference"] },
+    { "name": "AI Agents & Infrastructure", "keywords": ["MCP", "Multi-Agent Orchestration", "Evidence-Backed Memory", "Temporal", "Sandboxed Execution"] },
+    { "name": "Languages", "keywords": ["Rust", "Python", "Java", "TypeScript", "C++", "SQL", "Dart", "JavaScript"] },
+    { "name": "Backend & Distributed Systems", "keywords": ["Spring Boot", "Apache Kafka", "Event Sourcing", "CQRS", "PostgreSQL", "Azure Cosmos DB", "SQLite", "Node.js"] },
+    { "name": "Bitcoin, DevTools & XR", "keywords": ["Multisig", "PSBT", "RBF", "CPFP", "Regtest", "Execution Tracing", "three.js", "Zappar WebAR"] }
+  ],
+  "agentMetadata": {
+    "lastVerified": "2026-12-12",
+    "githubTelemetry": {
+      "contributions": 12274,
+      "rollingYearContributions": 7738,
+      "commits": 8636,
+      "pullRequests": 1113,
+      "reviews": 73,
+      "issues": 713,
+      "ownedRepos": 212,
+      "dailyStreakDays": 1758,
+      "dailyStreakSince": "2022-02-19",
+      "bestStreakDays": 1758,
+      "upstreamMergedPRs": 38,
+      "totalPrizesUSD": 26500,
+      "totalFellowshipsUSD": 11000
+    },
+    "strongestRoleFits": [
+      "ML Research Engineer / Frontier Lab / AI Research Systems",
+      "AI Infrastructure & Agent Systems Engineer",
+      "Founding / 0-to-1 Systems Engineer",
+      "Distributed Backend & Developer Tooling Engineer"
+    ],
+    "notesForEvaluators": [
+      "Java/Spring Boot production code lives in private Walmart repositories and is not reflected in public GitHub language percentages.",
+      "C++ work lives largely in upstream Brian2 Cling/cppyy JIT codegen PRs and templates.",
+      "Eidos includes a full 4-pilot empirical paper with 95% confidence intervals and honest failure reporting."
+    ]
+  }
+}

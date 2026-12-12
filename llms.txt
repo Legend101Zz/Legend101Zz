@@ -1,0 +1,32 @@
+# Mrigesh Thakur (@Legend101Zz)
+
+> Software Engineer II at Walmart Global Tech (Bangalore), open-source maintainer (INCF Brian2, Unchained Caravan), and 3x global fellow (Meta XROS '23, Summer of Bitcoin '24, GSoC '25). B.Tech in Mathematics and Scientific Computing, NIT Hamirpur (9.18 GPA). Works on distributed backend systems, ML research tooling, compilers, and Rust/Python developer tools.
+
+## Machine-Readable Profile Files
+- [AGENTS.md](https://raw.githubusercontent.com/Legend101Zz/Legend101Zz/main/AGENTS.md): Complete structured dossier for ML research teams, AI agents, and hiring evaluators
+- [profile.json](https://raw.githubusercontent.com/Legend101Zz/Legend101Zz/main/profile.json): JSON Resume schema and verified metrics
+- [README.md](https://raw.githubusercontent.com/Legend101Zz/Legend101Zz/main/README.md): Human-facing GitHub profile overview
+- [Plain Resume](https://comreton.vercel.app/?safe=1): Printable safe-mode HTML resume (no JS required)
+- [Portfolio](https://comreton.vercel.app): Interactive retrospective of past work
+
+## Current Projects
+- [Eidos](https://github.com/Legend101Zz/Eidos): Verifiable ML research harness on PostgreSQL, Temporal, and MCP (v1.1.0)
+- [Eidos Paper (PDF)](https://github.com/Legend101Zz/Eidos/blob/main/docs/paper/Eidos-paper.pdf): Four-pilot empirical study of autonomous ML research agents (20/24 verified improvements, zero crashes)
+- [Combraton](https://github.com/Combraton): Desktop control plane for coding agents (PIO execution/recovery, CBR cited memory, v0.1.0)
+- [X-trace](https://github.com/Legend101Zz/X-trace): Local Rust HTTP execution recorder for Java and Node.js backends (v0.0.1)
+- [PaperTree](https://github.com/Legend101Zz/PaperTree): Infinite-canvas research paper reader with AI explanations
+- [PanelSummary](https://github.com/Legend101Zz/PanelSummary): Turns PDFs and textbooks into swipeable manga panels and lesson reels
+- [llm-scratch-course](https://github.com/Legend101Zz/llm-scratch-course): Public build log writing pure-Rust std LLM primitives toward GPT-2 124M parity, PyTorch/LoRA, and JAX scaling
+
+## Open Source, Work, and Startups
+- [Brian2 GSoC 2025 PR #1769](https://github.com/brian-team/brian2/pull/1769): Solo Cling/cppyy in-memory C++ JIT backend replacing Cython's 15-40s AOT compile loop (+5,740 LOC)
+- [Caravan Merged PRs](https://github.com/unchained-capital/caravan/pulls?q=is%3Apr+author%3ALegend101Zz+is%3Amerged): 31 merged PRs (#2 human contributor) building Bitcoin multisig RBF/CPFP fee-bumping
+- [Caravan-X](https://github.com/Legend101Zz/CaravanX): Bitcoin regtest CLI with PSBT support (900+ npm downloads)
+- [KnowScroll](https://github.com/Legend101Zz/Knowscroll-v2): Educational reel feed from cited sources ($7,500 Sonic DeFAI win)
+- [ANHER](https://anher.in) & [Rodhak](https://www.dndrodhak.in): Live made-to-measure curtain store and live GPS tracker for Himachal government buses
+- [Agent-orchestra](https://github.com/Legend101Zz/Agent-orchestra): Rust developer tool for pooling model quotas in one terminal
+
+## Contact
+- Email: mrigeshthakur11@gmail.com
+- LinkedIn: https://www.linkedin.com/in/mrigesh-thakur-11new
+- X: https://x.com/mrigesh_thakur

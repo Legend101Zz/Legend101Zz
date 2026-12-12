@@ -100,19 +100,32 @@ const perYear = years.map((y) => {
 });
 const allTime = perYear.reduce((n, y) => n + y.total, 0);
 
-// The record streak is a lifetime figure, so measure it over every year we
-// fetched, not just the rolling window - a streak that started before the
-// window opened still counts.
-let best = 0, run = 0;
+// Measure both the lifetime longest streak and the current daily streak across
+// the full deduplicated history so streaks > 365 days are never truncated.
+const byDate = new Map();
 for (const y of years) {
-  const days = u[`y${y}`].contributionCalendar.weeks.flatMap((w) => w.contributionDays.map((d) => d.contributionCount));
-  for (const n of days) { if (n > 0) { run++; best = Math.max(best, run); } else run = 0; }
+  for (const w of u[`y${y}`].contributionCalendar.weeks) {
+    for (const d of w.contributionDays) byDate.set(d.date, d.contributionCount);
+  }
+}
+const allDays = [...byDate.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+const today = new Date().toISOString().slice(0, 10);
+
+let best = 0, bestStart = '', bestEnd = '', run = 0, runStart = '';
+for (const [date, n] of allDays) {
+  if (n > 0) {
+    if (run === 0) runStart = date;
+    run++;
+    if (run > best) { best = run; bestStart = runStart; bestEnd = date; }
+  } else run = 0;
 }
 
-let cur = 0;
-for (let i = rollDays.length - 1; i >= 0; i--) {
-  if (rollDays[i].contributionCount > 0) cur++;
-  else if (i !== rollDays.length - 1) break;
+const pastDays = allDays.filter(([date]) => date <= today);
+let cur = 0, curStart = '';
+for (let i = pastDays.length - 1; i >= 0; i--) {
+  const [date, n] = pastDays[i];
+  if (n > 0) { cur++; curStart = date; }
+  else if (date !== today) break;
 }
 const busiest = rollDays.reduce((a, b) => (b.contributionCount > a.contributionCount ? b : a), rollDays[0]);
 
@@ -138,7 +151,7 @@ const langTotal = langs.reduce((n, l) => n + l[1], 0) || 1;
 await mkdir(OUT, { recursive: true });
 await writeFile(
   path.join(OUT, 'contributions.json'),
-  JSON.stringify({ user: USER, generated: new Date().toISOString(), rollTotal, allTime, best, cur, busiest, perYear, days: rollDays }, null, 0)
+  JSON.stringify({ user: USER, generated: new Date().toISOString(), rollTotal, allTime, best, bestStart, bestEnd, cur, curStart, busiest, perYear, days: rollDays }, null, 0)
 );
 
 const paperDefs = `<defs>
@@ -219,7 +232,7 @@ ${paperDefs}
   <rect x="-140" y="${gridTop - 16}" width="120" height="${7 * P + 22}" fill="url(#sweep)">
     <animateTransform attributeName="transform" type="translate" from="0 0" to="${W + 200} 0" dur="7s" repeatCount="indefinite"/>
   </rect>
-  <text x="14" y="${H - 15}" font-size="10.5" fill="${INK.soft}" font-family="${MONO}">${rollTotal.toLocaleString('en')} in the last year · longest streak ${best} days · busiest ${busiest.contributionCount} on ${busiest.date}</text>
+  <text x="14" y="${H - 15}" font-size="10.5" fill="${INK.soft}" font-family="${MONO}">daily streak ${cur.toLocaleString('en')}d · longest ${best.toLocaleString('en')}d · ${rollTotal.toLocaleString('en')} last year · busiest ${busiest.contributionCount} on ${busiest.date}</text>
   <text x="${W - 106}" y="${H - 15}" text-anchor="end" font-size="10" fill="${INK.soft}" font-family="${MONO}">less</text>
   ${legend}<text x="${W - 14}" y="${H - 15}" text-anchor="end" font-size="10" fill="${INK.soft}" font-family="${MONO}">more</text>
 </svg>`;
@@ -234,7 +247,7 @@ ${paperDefs}
     ['PULL REQUESTS', perYear.reduce((n, y) => n + y.prs, 0).toLocaleString('en')],
     ['REVIEWS', perYear.reduce((n, y) => n + y.reviews, 0).toLocaleString('en')],
     ['REPOS', String(repos.length)],
-    ['STREAK', `${best}d`],
+    ['DAILY STREAK', `${cur.toLocaleString('en')}d`],
   ];
   const W = 880, H = 76, cell = (W - 24) / regs.length;
   const cells = regs.map(([k, v], i) => {
@@ -247,6 +260,38 @@ ${paperDefs}
   <rect x="3" y="3" width="${W - 6}" height="${H - 6}" rx="4" fill="none" stroke="${INK.amber}" stroke-width="1" opacity=".25"/>
   ${cells}
   <circle cx="${W - 16}" cy="${H - 14}" r="3.4" fill="${INK.red}"><animate attributeName="opacity" values=".3;1;.3" dur="2.4s" repeatCount="indefinite"/></circle>
+</svg>`);
+}
+
+/* --------------------------------------------------------- daily streak */
+{
+  const W = 880, H = 104;
+  const SANS = "-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif";
+  const fmtDate = (d) => d ? new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }) : '—';
+  const todayCount = byDate.get(today) || 0;
+  await writeFile(path.join(OUT, 'streak.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="daily streak: ${cur} days active since ${curStart}, longest streak ${best} days">
+  <rect width="${W}" height="${H}" rx="8" fill="${INK.screen}"/>
+  <rect x="3" y="3" width="${W - 6}" height="${H - 6}" rx="6" fill="none" stroke="${INK.amber}" stroke-width="1" opacity=".25"/>
+  <line x1="293" y1="18" x2="293" y2="86" stroke="${INK.amber}" stroke-width="1" opacity=".18"/>
+  <line x1="586" y1="18" x2="586" y2="86" stroke="${INK.amber}" stroke-width="1" opacity=".18"/>
+
+  <!-- Left: Current Daily Streak -->
+  <circle cx="84" cy="28" r="4" fill="${INK.red}">
+    <animate attributeName="opacity" values=".35;1;.35" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="154" y="31" text-anchor="middle" font-size="10" fill="${INK.amber}" opacity=".75" letter-spacing="1.4" font-family="${MONO}">DAILY STREAK</text>
+  <text x="146" y="65" text-anchor="middle" font-size="28" font-weight="700" fill="${INK.amber}" font-family="${MONO}">${cur.toLocaleString('en')}d</text>
+  <text x="146" y="85" text-anchor="middle" font-size="11" fill="${INK.paper}" opacity=".72" font-family="${SANS}">since ${esc(fmtDate(curStart))} · ${todayCount} today</text>
+
+  <!-- Center: Longest Streak -->
+  <text x="440" y="31" text-anchor="middle" font-size="10" fill="${INK.amber}" opacity=".75" letter-spacing="1.4" font-family="${MONO}">LONGEST STREAK</text>
+  <text x="440" y="65" text-anchor="middle" font-size="28" font-weight="700" fill="${INK.paper}" font-family="${MONO}">${best.toLocaleString('en')}d</text>
+  <text x="440" y="85" text-anchor="middle" font-size="11" fill="${INK.paper}" opacity=".72" font-family="${SANS}">${esc(fmtDate(bestStart))} → ${esc(fmtDate(bestEnd))}</text>
+
+  <!-- Right: Rolling Year & Peak Day -->
+  <text x="733" y="31" text-anchor="middle" font-size="10" fill="${INK.amber}" opacity=".75" letter-spacing="1.4" font-family="${MONO}">LAST 365 DAYS</text>
+  <text x="733" y="65" text-anchor="middle" font-size="28" font-weight="700" fill="#58D6D8" font-family="${MONO}">${rollTotal.toLocaleString('en')}</text>
+  <text x="733" y="85" text-anchor="middle" font-size="11" fill="${INK.paper}" opacity=".72" font-family="${SANS}">peak ${busiest.contributionCount} on ${esc(fmtDate(busiest.date))}</text>
 </svg>`);
 }
 
@@ -364,9 +409,9 @@ ${paperDefs}
   const stamp = new Date().toISOString().slice(0, 10).replace(/-/g, '');
   const readme = path.join(ROOT, 'README.md');
   const before = await readFile(readme, 'utf8');
-  const after = before.replace(/\.\/assets\/(contributions|registers|radar|languages|manga)\.svg(\?v=\d+)?/g, `./assets/$1.svg?v=${stamp}`);
+  const after = before.replace(/\.\/assets\/(contributions|registers|streak|radar|languages|manga)\.svg(\?v=\d+)?/g, `./assets/$1.svg?v=${stamp}`);
   if (after !== before) { await writeFile(readme, after); console.log(`chart: stamped README image urls v=${stamp}`); }
 }
 
-console.log(`chart: ${allTime} contributions since ${FIRST_YEAR} · ${langs.length} languages · streak ${best}d → assets/`);
+console.log(`chart: ${allTime} contributions since ${FIRST_YEAR} · ${langs.length} languages · daily ${cur}d · best ${best}d → assets/`);
 console.log('chart: ' + langs.map(([n, v]) => `${n} ${((v / langTotal) * 100).toFixed(1)}%`).join(' · '));
