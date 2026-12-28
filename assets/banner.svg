@@ -9,8 +9,9 @@
     <clipPath id="screen"><rect x="600" y="58" width="196" height="120" rx="7"/></clipPath>
   </defs>
 
-  <rect width="1000" height="250" fill="#F1EADB"/>
-  <rect width="1000" height="250" fill="url(#dotT)" opacity=".5"/>
+  <rect width="1000" height="250" rx="12" fill="#F1EADB"/>
+  <rect width="1000" height="250" rx="12" fill="url(#dotT)" opacity=".5"/>
+  <rect x="8" y="8" width="984" height="234" rx="8" fill="none" stroke="#22304A" stroke-width="1" opacity=".16"/>
 
   <g stroke="#22304A" stroke-width="2" fill="none">
     <path d="M905 0v14"/>
@@ -53,8 +54,8 @@
 
     <rect x="600" y="184" width="196" height="12" rx="3" fill="#16202F"/>
     <g fill="#F7CE6D" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="8.5" opacity=".92">
-      <text x="612" y="193">2021</text><text x="652" y="193">$26.5k</text>
-      <text x="702" y="193">38 PRs</text><text x="752" y="193">6 exit(1)</text>
+      <text x="610" y="193">2021</text><text x="648" y="193">$26.5k</text>
+      <text x="698" y="193">38 PRs</text><text x="744" y="193">6 exit(1)</text>
     </g>
     <circle cx="806" cy="190" r="3.2" fill="#DF5C3A">
       <animate attributeName="opacity" values=".35;1;.35" dur="2.6s" repeatCount="indefinite"/>
@@ -67,7 +68,7 @@
     <text x="72" y="136" font-size="18" font-weight="600" fill="#22304A" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">Mrigesh Thakur</text>
     <text x="72" y="162" font-size="13.5" fill="#5C6A82" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">software engineer · ml &amp; systems</text>
     <text x="72" y="196" font-size="12.5" fill="#177C80" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">xros 2023 · sob 2024 · gsoc 2025</text>
-    <text x="72" y="220" font-size="13" fill="#5C6A82" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">$ <tspan fill="#22304A">open comreton.vercel.app</tspan><tspan fill="#DF5C3A">_</tspan></text>
+    <text x="72" y="220" font-size="13" fill="#5C6A82" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">$ <tspan fill="#22304A">open comreton.com</tspan><tspan fill="#DF5C3A">_</tspan></text>
   </g>
 
   <g fill="#22304A" opacity=".5">

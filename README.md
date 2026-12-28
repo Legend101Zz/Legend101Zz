@@ -1,13 +1,14 @@
 <p align="center">
-  <a href="https://comreton.vercel.app">
-    <img src="./assets/banner.svg" alt="comreton, Mrigesh Thakur" width="100%">
+  <a href="https://comreton.com">
+    <img src="./assets/banner.svg?v=2026122816" alt="comreton, Mrigesh Thakur" width="100%">
   </a>
 </p>
 
 <p align="center">
   <samp>
-    <a href="https://comreton.vercel.app">comreton.vercel.app</a> ·
-    <a href="https://comreton.vercel.app/?safe=1">resume</a> ·
+    <a href="https://comreton.com">comreton.com</a> ·
+    <a href="https://comreton.com/resume/">resume</a> ·
+    <a href="https://comreton.com/writing/">writing</a> ·
     <a href="https://github.com/Legend101Zz/Eidos/blob/main/docs/paper/Eidos-paper.pdf">eidos paper</a> ·
     <a href="https://www.linkedin.com/in/mrigesh-thakur-11new">linkedin</a> ·
     <a href="https://x.com/mrigesh_thakur">x</a> ·
@@ -19,14 +20,14 @@
 
 I am Mrigesh. I grew up in the mountains of Himachal Pradesh, studied Mathematics and Scientific Computing at NIT Hamirpur (9.18 GPA), and work as a Software Engineer II at Walmart Global Tech in Bangalore.
 
-Everything I have built over the last five years, including the six startups that failed, lives at [comreton.vercel.app](https://comreton.vercel.app).
+Everything I have built over the last five years, including the six startups that failed, lives at [comreton.com](https://comreton.com).
 
 <p align="center">
   <img alt="a 3d computer bug crawling across a terminal floor and eating a line of text" src="./assets/bug-eater.svg" width="100%">
 </p>
 
 <p align="center">
-  <img alt="registers: 12,274 contributions, 8,636 commits, 1,113 pull requests, 73 reviews, 212 repos, 1,758d daily streak" src="./assets/registers.svg?v=20261228" width="100%">
+  <img alt="registers: 14,770 contributions, 10,704 commits, 1,378 pull requests, 73 reviews, 214 repos, 1,774d daily streak" src="./assets/registers.svg?v=2026122816" width="100%">
 </p>
 
 ---
@@ -84,21 +85,21 @@ People sometimes ask why I keep building on top of a good job, especially now in
 ### the tape
 
 <p align="center">
-  <img alt="daily streak: 1,758 days active since Feb 19, 2022; longest streak 1,758 days; 7,738 contributions in the last 365 days" src="./assets/streak.svg?v=20261228" width="100%">
+  <img alt="daily streak: 1,774 days active since Feb 19, 2022; longest streak 1,774 days; 10,167 contributions in the last 365 days" src="./assets/streak.svg?v=2026122816" width="100%">
 </p>
 
 <p align="center">
-  <img alt="what the work is made of: 8,636 commits, 1,113 pull requests, 73 reviews, 713 issues, 212 repos" src="./assets/radar.svg?v=20261228" width="49%">
-  <img alt="most used languages: JS 41.5%, TS 19.9%, Python 13.8%, HTML 11.1%, CSS 6.7%, Rust 4.9%, plus Java and C++ at work and in Brian2" src="./assets/languages.svg?v=20261228" width="49%">
+  <img alt="what the work is made of: 10,704 commits, 1,378 pull requests, 73 reviews, 821 issues, 214 repos" src="./assets/radar.svg?v=2026122816" width="49%">
+  <img alt="most used languages: JS 41.3%, TS 20.0%, Python 14.4%, HTML 10.9%, CSS 6.6%, Rust 4.9%, plus Java and C++ at work and in Brian2" src="./assets/languages.svg?v=2026122816" width="49%">
 </p>
 
 <p align="center">
-  <a href="https://comreton.vercel.app/tape" title="hover any day for the count">
-    <img alt="every contribution since 2021, printed as halftone" src="./assets/contributions.svg?v=20261228" width="100%">
+  <a href="https://comreton.com/tape" title="hover any day for the count">
+    <img alt="every contribution since 2021, printed as halftone" src="./assets/contributions.svg?v=2026122816" width="100%">
   </a>
 </p>
 
-<p align="center"><sub><a href="https://comreton.vercel.app/tape">hover any day →</a> the same tape, live, with the count under your cursor</sub></p>
+<p align="center"><sub><a href="https://comreton.com/tape">hover any day →</a> the same tape, live, with the count under your cursor</sub></p>
 
 <details>
 <summary><code>cat /dev/tape --extended</code> (contribution snake and manga easter egg)</summary>
@@ -110,7 +111,7 @@ People sometimes ask why I keep building on top of a good job, especially now in
   </picture>
 </p>
 <p align="center">
-  <img alt="a manga lover, which is why PanelSummary turns PDFs into it" src="./assets/manga.svg?v=20261228" width="49%">
+  <img alt="a manga lover, which is why PanelSummary turns PDFs into it" src="./assets/manga.svg?v=2026122816" width="49%">
 </p>
 </details>
 
@@ -120,8 +121,8 @@ People sometimes ask why I keep building on top of a good job, especially now in
 - Structured dossier: [`./AGENTS.md`](./AGENTS.md)
 - LLM directory: [`./llms.txt`](./llms.txt)
 - JSON Resume + verified metrics: [`./profile.json`](./profile.json)
-- Plain HTML resume: [`https://comreton.vercel.app/?safe=1`](https://comreton.vercel.app/?safe=1)
-- Plain-text mirror of SVG stats (2021-2026): 12,274 contributions, 8,636 commits, 1,113 pull requests, 73 reviews, 713 issues, 212 owned repos, 1,758-day daily streak (active since Feb 19, 2022). Public GitHub language percentages omit private Walmart Java/Spring Boot repos and upstream Brian2 C++/Cling codegen PRs.
+- Plain HTML resume: [`https://comreton.com/resume/`](https://comreton.com/resume/)
+- Plain-text mirror of SVG stats (2021-2026): 14,770 contributions, 10,704 commits, 1,378 pull requests, 73 reviews, 821 issues, 214 owned repos, 1,774-day daily streak (active since Feb 19, 2022). Public GitHub language percentages omit private Walmart Java/Spring Boot repos and upstream Brian2 C++/Cling codegen PRs.
 - Primary role fit: ML Research Engineer / Research Systems (`Eidos` + paper, `Brian2` Cling/cppyy JIT, `llm-scratch-course` Rust/PyTorch/JAX, Walmart LightGBM 5M+ users, Math & Scientific Computing 9.18 GPA), AI Infrastructure & Agent Systems (`Combraton`, `Eidos` MCP, Walmart MCP), Distributed Backend & DevTools (Walmart Fixit LMD, `X-trace`, `Caravan`).
 
 </details>
@@ -139,8 +140,9 @@ opening a channel…
 ```
 
 [email](mailto:mrigeshthakur11@gmail.com) ·
-[portfolio](https://comreton.vercel.app) ·
-[boring resume](https://comreton.vercel.app/?safe=1) ·
+[portfolio](https://comreton.com) ·
+[resume](https://comreton.com/resume/) ·
+[writing](https://comreton.com/writing/) ·
 [linkedin](https://www.linkedin.com/in/mrigesh-thakur-11new) ·
 [x](https://x.com/mrigesh_thakur)
 

@@ -6,8 +6,9 @@
 - [AGENTS.md](https://raw.githubusercontent.com/Legend101Zz/Legend101Zz/main/AGENTS.md): Complete structured dossier for ML research teams, AI agents, and hiring evaluators
 - [profile.json](https://raw.githubusercontent.com/Legend101Zz/Legend101Zz/main/profile.json): JSON Resume schema and verified metrics
 - [README.md](https://raw.githubusercontent.com/Legend101Zz/Legend101Zz/main/README.md): Human-facing GitHub profile overview
-- [Plain Resume](https://comreton.vercel.app/?safe=1): Printable safe-mode HTML resume (no JS required)
-- [Portfolio](https://comreton.vercel.app): Interactive retrospective of past work
+- [Plain Resume](https://comreton.com/resume/): Printable HTML resume (no JS required)
+- [Portfolio](https://comreton.com): Interactive retrospective of past work
+- [Writing](https://comreton.com/writing/): Short pieces about things I built
 
 ## Current Projects
 - [Eidos](https://github.com/Legend101Zz/Eidos): Verifiable ML research harness on PostgreSQL, Temporal, and MCP (v1.1.0)

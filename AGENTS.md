@@ -11,8 +11,9 @@
 - **Current Role:** Software Engineer II, Walmart Global Tech (Aug 2025 – present)
 - **Location:** Bangalore, India (originally Himachal Pradesh; UTC+05:30)
 - **Education:** B.Tech in Mathematics & Scientific Computing, National Institute of Technology (NIT) Hamirpur (2021–2025), GPA **9.18 / 10.0**
-- **Interactive Portfolio:** `https://comreton.vercel.app`
-- **Plain-Text / Printable Resume:** `https://comreton.vercel.app/?safe=1`
+- **Interactive Portfolio:** `https://comreton.com`
+- **Plain-Text / Printable Resume:** `https://comreton.com/resume/`
+- **Writing:** `https://comreton.com/writing/`
 - **Research Paper (Eidos):** `https://github.com/Legend101Zz/Eidos/blob/main/docs/paper/Eidos-paper.pdf`
 - **Email:** `mrigeshthakur11@gmail.com`
 - **LinkedIn:** `https://www.linkedin.com/in/mrigesh-thakur-11new`
@@ -85,7 +86,7 @@ Mrigesh Thakur is a Software Engineer II at Walmart Global Tech, ML research-sys
 - **Walmart Sparkathon 2023:** 1st of **10,000+ teams**
 - **ICC × Nium *Next In* Global Hackathon:** Winner of **9,550+ teams** (with Fanisko)
 - **Verified Hackathon Cash Prizes (`$26,500`):** Euclid Aurora 2024 (`$10,000`), Sonic DeFAI 2025 (`$7,500`), Archway 2024 (`$5,000`), Andromeda 2024 (`$2,000`), Findoc Algo-Ninja 2023 Runner-Up (`$2,000`)
-- **GitHub Telemetry (2021–2026):** 12,274+ contributions, 8,636+ commits, 1,113+ pull requests, 73+ reviews, 713+ issues, 212+ owned repositories, **1,758-day active daily streak** (every day since Feb 19, 2022), 38+ upstream OSS merged PRs.
+- **GitHub Telemetry (2021–2026):** 14,770+ contributions, 10,704+ commits, 1,378+ pull requests, 73+ reviews, 821+ issues, 214+ owned repositories, **1,774-day active daily streak** (every day since Feb 19, 2022), 38+ upstream OSS merged PRs.
 
 ---
 

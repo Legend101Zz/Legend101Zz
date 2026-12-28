@@ -1,30 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 300" width="430" height="300" role="img" aria-label="what the work is made of">
-<defs>
-    <pattern id="g" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(15)">
-      <circle cx="1.2" cy="1.2" r="1.1" fill="#177C80" opacity=".13"/>
-    </pattern>
-    <linearGradient id="sweep" x1="0" x2="1" y1="0" y2="0">
-      <stop offset="0" stop-color="#F7CE6D" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#F7CE6D" stop-opacity=".55"/>
-      <stop offset="1" stop-color="#F7CE6D" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <rect width="430" height="300" fill="#F1EADB"/><rect width="430" height="300" fill="url(#g)"/>
-  <text x="14" y="22" font-size="13" fill="#22304A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">what the work is made of</text>
-  <line x1="14" y1="28" x2="416" y2="28" stroke="#22304A" stroke-width="1" opacity=".25"/>
-  <polygon points="215.0,129.0 234.9,140.5 234.9,163.5 215.0,175.0 195.1,163.5 195.1,140.5" fill="none" stroke="#22304A" stroke-width=".8" opacity="0.16"/><polygon points="215.0,106.0 254.8,129.0 254.8,175.0 215.0,198.0 175.2,175.0 175.2,129.0" fill="none" stroke="#22304A" stroke-width=".8" opacity="0.16"/><polygon points="215.0,83.0 274.8,117.5 274.8,186.5 215.0,221.0 155.2,186.5 155.2,117.5" fill="none" stroke="#22304A" stroke-width=".8" opacity="0.16"/><polygon points="215.0,60.0 294.7,106.0 294.7,198.0 215.0,244.0 135.3,198.0 135.3,106.0" fill="none" stroke="#22304A" stroke-width=".8" opacity="0.35"/><line x1="215" y1="152" x2="215.0" y2="60.0" stroke="#22304A" stroke-width=".8" opacity=".2"/><line x1="215" y1="152" x2="294.7" y2="106.0" stroke="#22304A" stroke-width=".8" opacity=".2"/><line x1="215" y1="152" x2="294.7" y2="198.0" stroke="#22304A" stroke-width=".8" opacity=".2"/><line x1="215" y1="152" x2="215.0" y2="244.0" stroke="#22304A" stroke-width=".8" opacity=".2"/><line x1="215" y1="152" x2="135.3" y2="198.0" stroke="#22304A" stroke-width=".8" opacity=".2"/><line x1="215" y1="152" x2="135.3" y2="106.0" stroke="#22304A" stroke-width=".8" opacity=".2"/>
-  <polygon points="215.0,60.0 277.1,116.2 252.0,173.3 215.0,218.5 184.5,169.6 170.5,126.3" fill="#177C80" fill-opacity=".3" stroke="#177C80" stroke-width="2">
-    <animateTransform attributeName="transform" type="scale" additive="sum" values="1;1.03;1" dur="4s" repeatCount="indefinite"/>
-    <animate attributeName="fill-opacity" values=".3;.42;.3" dur="4s" repeatCount="indefinite"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 326" width="430" height="326" role="img" aria-label="what the work is made of">
+  <defs><pattern id="rd-dot" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(20)">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#177C80" opacity=".10"/>
+    </pattern></defs>
+  <rect width="430" height="326" rx="12" fill="#F1EADB"/>
+  <rect width="430" height="326" rx="12" fill="url(#rd-dot)"/>
+  <rect x="7" y="7" width="416" height="312" rx="8" fill="none" stroke="#22304A" stroke-width="1" opacity=".16"/>
+
+  <text x="20" y="34" font-size="16.5" font-style="italic" fill="#22304A" font-family="Georgia,'Iowan Old Style',Palatino,serif">what the work is made of</text>
+  <text x="410" y="33" text-anchor="end" font-size="9.5" fill="#5C6A82" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">since 2021</text>
+  <line x1="20" y1="45" x2="410" y2="45" stroke="#22304A" stroke-width="1" opacity=".16"/>
+
+  <polygon points="215.0,153.3 231.2,162.6 231.2,181.4 215.0,190.8 198.8,181.4 198.8,162.6" fill="none" fill-opacity="0" stroke="#22304A" stroke-width="0.75" opacity="0.16"/><polygon points="215.0,134.5 247.5,153.3 247.5,190.8 215.0,209.5 182.5,190.8 182.5,153.3" fill="none" fill-opacity="0" stroke="#22304A" stroke-width="0.75" opacity="0.16"/><polygon points="215.0,115.8 263.7,143.9 263.7,200.1 215.0,228.3 166.3,200.1 166.3,143.9" fill="none" fill-opacity="0" stroke="#22304A" stroke-width="0.75" opacity="0.16"/><polygon points="215.0,97.0 280.0,134.5 280.0,209.5 215.0,247.0 150.0,209.5 150.0,134.5" fill="#E6DDC9" fill-opacity="0.35" stroke="#22304A" stroke-width="1" opacity="0.3"/><line x1="215" y1="172" x2="215.0" y2="97.0" stroke="#22304A" stroke-width="0.75" opacity=".18"/><line x1="215" y1="172" x2="280.0" y2="134.5" stroke="#22304A" stroke-width="0.75" opacity=".18"/><line x1="215" y1="172" x2="280.0" y2="209.5" stroke="#22304A" stroke-width="0.75" opacity=".18"/><line x1="215" y1="172" x2="215.0" y2="247.0" stroke="#22304A" stroke-width="0.75" opacity=".18"/><line x1="215" y1="172" x2="150.0" y2="209.5" stroke="#22304A" stroke-width="0.75" opacity=".18"/><line x1="215" y1="172" x2="150.0" y2="134.5" stroke="#22304A" stroke-width="0.75" opacity=".18"/>
+  <circle cx="215" cy="172" r="2.2" fill="#22304A" opacity=".3"/>
+  <polygon points="215.0,97.0 265.6,142.8 245.1,189.4 215.0,226.3 189.9,186.5 177.4,150.3" fill="#177C80" fill-opacity=".26" stroke="#177C80" stroke-width="2.2" stroke-linejoin="round">
+    <animate attributeName="fill-opacity" values=".22;.34;.22" dur="4.5s" repeatCount="indefinite"/>
   </polygon>
-  <g transform="translate(215 152)"><line x1="0" y1="0" x2="92" y2="0" stroke="#F7CE6D" stroke-width="1.6" opacity=".55">
-    <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/></line></g>
-  <circle cx="215.0" cy="60.0" r="4" fill="#DF5C3A" stroke="#F1EADB" stroke-width="1.4"><title>commits: 10701</title></circle><circle cx="277.1" cy="116.2" r="4" fill="#DF5C3A" stroke="#F1EADB" stroke-width="1.4"><title>pull requests: 1374</title></circle><circle cx="252.0" cy="173.3" r="4" fill="#DF5C3A" stroke="#F1EADB" stroke-width="1.4"><title>reviews: 73</title></circle><circle cx="215.0" cy="218.5" r="4" fill="#DF5C3A" stroke="#F1EADB" stroke-width="1.4"><title>issues: 817</title></circle><circle cx="184.5" cy="169.6" r="4" fill="#DF5C3A" stroke="#F1EADB" stroke-width="1.4"><title>stars: 34</title></circle><circle cx="170.5" cy="126.3" r="4" fill="#DF5C3A" stroke="#F1EADB" stroke-width="1.4"><title>repos: 178</title></circle><text x="215.0" y="40.9" text-anchor="middle" font-size="10.5" fill="#22304A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">commits</text>
-    <text x="215.0" y="52.9" text-anchor="middle" font-size="11" fill="#DF5C3A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">10,701</text><text x="313.8" y="98.0" text-anchor="start" font-size="10.5" fill="#22304A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">pull requests</text>
-    <text x="313.8" y="110.0" text-anchor="start" font-size="11" fill="#DF5C3A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">1,374</text><text x="313.8" y="212.0" text-anchor="start" font-size="10.5" fill="#22304A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">reviews</text>
-    <text x="313.8" y="224.0" text-anchor="start" font-size="11" fill="#DF5C3A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">73</text><text x="215.0" y="269.1" text-anchor="middle" font-size="10.5" fill="#22304A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">issues</text>
-    <text x="215.0" y="281.1" text-anchor="middle" font-size="11" fill="#DF5C3A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">817</text><text x="116.2" y="212.0" text-anchor="end" font-size="10.5" fill="#22304A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">stars</text>
-    <text x="116.2" y="224.0" text-anchor="end" font-size="11" fill="#DF5C3A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">34</text><text x="116.2" y="98.0" text-anchor="end" font-size="10.5" fill="#22304A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">repos</text>
-    <text x="116.2" y="110.0" text-anchor="end" font-size="11" fill="#DF5C3A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">178</text>
-  <text x="14" y="288" font-size="9.5" fill="#5C6A82" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">since 2021 · log scale, or commits would eat the chart</text>
+  <circle cx="215.0" cy="97.0" r="4.2" fill="#DF5C3A" stroke="#F1EADB" stroke-width="1.6"><title>commits: 10,704</title></circle><circle cx="265.6" cy="142.8" r="4.2" fill="#DF5C3A" stroke="#F1EADB" stroke-width="1.6"><title>pull requests: 1,378</title></circle><circle cx="245.1" cy="189.4" r="4.2" fill="#DF5C3A" stroke="#F1EADB" stroke-width="1.6"><title>reviews: 73</title></circle><circle cx="215.0" cy="226.3" r="4.2" fill="#DF5C3A" stroke="#F1EADB" stroke-width="1.6"><title>issues: 821</title></circle><circle cx="189.9" cy="186.5" r="4.2" fill="#DF5C3A" stroke="#F1EADB" stroke-width="1.6"><title>stars: 35</title></circle><circle cx="177.4" cy="150.3" r="4.2" fill="#DF5C3A" stroke="#F1EADB" stroke-width="1.6"><title>repos: 214</title></circle><text x="215.0" y="69" text-anchor="middle" font-size="10.5" fill="#22304A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">commits</text>
+    <text x="215.0" y="83" text-anchor="middle" font-size="11.5" font-weight="700" fill="#DF5C3A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">10,704</text><text x="294.0" y="129" text-anchor="start" font-size="10.5" fill="#22304A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">pull requests</text>
+    <text x="294.0" y="143" text-anchor="start" font-size="11.5" font-weight="700" fill="#DF5C3A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">1,378</text><text x="294.0" y="207" text-anchor="start" font-size="10.5" fill="#22304A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">reviews</text>
+    <text x="294.0" y="221" text-anchor="start" font-size="11.5" font-weight="700" fill="#DF5C3A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">73</text><text x="215.0" y="266" text-anchor="middle" font-size="10.5" fill="#22304A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">issues</text>
+    <text x="215.0" y="280" text-anchor="middle" font-size="11.5" font-weight="700" fill="#DF5C3A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">821</text><text x="136.0" y="207" text-anchor="end" font-size="10.5" fill="#22304A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">stars</text>
+    <text x="136.0" y="221" text-anchor="end" font-size="11.5" font-weight="700" fill="#DF5C3A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">35</text><text x="136.0" y="129" text-anchor="end" font-size="10.5" fill="#22304A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">repos</text>
+    <text x="136.0" y="143" text-anchor="end" font-size="11.5" font-weight="700" fill="#DF5C3A" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">214</text>
+
+  <line x1="20" y1="292" x2="410" y2="292" stroke="#22304A" stroke-width="1" opacity=".12"/>
+  <text x="20" y="309" font-size="9.2" fill="#5C6A82" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">log-scaled · otherwise commits would eat the web</text>
 </svg>

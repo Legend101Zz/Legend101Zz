@@ -4,7 +4,7 @@
     "name": "Mrigesh Thakur",
     "label": "Software Engineer II @ Walmart Global Tech · ML Research Systems & Rust Builder · 3x OSS Fellow",
     "email": "mrigeshthakur11@gmail.com",
-    "url": "https://comreton.vercel.app",
+    "url": "https://comreton.com",
     "summary": "Software Engineer II at Walmart Global Tech, ML research-systems builder, and 3x consecutive global open-source fellow (Meta XROS '23, Summer of Bitcoin '24, GSoC '25) with a B.Tech in Mathematics & Scientific Computing (9.18 GPA, NIT Hamirpur). Works at the two edges of the AI stack — kernels, in-memory JIT compute, and decentralized inference below; verifiable ML research and agent loops above. Author of Eidos (+ 4-pilot empirical paper), solo Cling/cppyy JIT contributor to Brian2 (+5,740 LOC), #2 human contributor to Unchained Caravan (31 merged PRs), Walmart Sparkathon #1 of 10,000+ teams, and builder of 9 startups/products including Appy (robotic apple harvester, Best Paper ABHIGYA '23) and NITH-Portal (4,000+ students).",
     "location": {
       "city": "Bangalore",
@@ -31,7 +31,7 @@
       {
         "network": "Portfolio",
         "username": "comreton",
-        "url": "https://comreton.vercel.app"
+        "url": "https://comreton.com"
       }
     ]
   },
@@ -244,18 +244,18 @@
     { "name": "Bitcoin, DevTools & XR", "keywords": ["Multisig", "PSBT", "RBF", "CPFP", "Regtest", "Execution Tracing", "three.js", "Zappar WebAR"] }
   ],
   "agentMetadata": {
-    "lastVerified": "2026-12-12",
+    "lastVerified": "2026-12-28",
     "githubTelemetry": {
-      "contributions": 12274,
-      "rollingYearContributions": 7738,
-      "commits": 8636,
-      "pullRequests": 1113,
+      "contributions": 14770,
+      "rollingYearContributions": 10167,
+      "commits": 10704,
+      "pullRequests": 1378,
       "reviews": 73,
-      "issues": 713,
-      "ownedRepos": 212,
-      "dailyStreakDays": 1758,
+      "issues": 821,
+      "ownedRepos": 214,
+      "dailyStreakDays": 1774,
       "dailyStreakSince": "2022-02-19",
-      "bestStreakDays": 1758,
+      "bestStreakDays": 1774,
       "upstreamMergedPRs": 38,
       "totalPrizesUSD": 26500,
       "totalFellowshipsUSD": 11000
