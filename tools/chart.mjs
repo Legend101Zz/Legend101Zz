@@ -40,6 +40,11 @@ const INK = {
   screen: '#16202F',
   screenTop: '#111926',
   cyan: '#58D6D8',
+  g1: '#8CD99B',
+  g2: '#40C463',
+  g3: '#2B9648',
+  g4: '#1A6533',
+  gSpark: '#B8F5C5',
 };
 const MONO = 'ui-monospace,SFMono-Regular,Menlo,Consolas,monospace';
 const SERIF = "Georgia,'Iowan Old Style',Palatino,serif";
@@ -213,8 +218,9 @@ const crtGrad = (id = 'crt') => `<linearGradient id="${id}" x1="0" y1="0" x2="0"
   // Robust percentile / log scaling so one massive spike day/week never crushes normal activity
   const activeWeeks = perYear.flatMap((y) => y.weeks).filter((n) => n > 0).sort((a, b) => a - b);
   const wkCap = Math.max(quantile(activeWeeks, 0.96), 80);
-  const wkTeal = Math.max(quantile(activeWeeks, 0.72), 25);
-  const wkRed = Math.max(quantile(activeWeeks, 0.92), 70);
+  const wkL2 = Math.max(quantile(activeWeeks, 0.35), 14);
+  const wkL3 = Math.max(quantile(activeWeeks, 0.72), 28);
+  const wkL4 = Math.max(quantile(activeWeeks, 0.90), 65);
   const wkMega = Math.max(quantile(activeWeeks, 0.985), 250);
 
   const activeDays = rollDays.map((d) => d.contributionCount).filter((n) => n > 0).sort((a, b) => a - b);
@@ -234,33 +240,32 @@ const crtGrad = (id = 'crt') => `<linearGradient id="${id}" x1="0" y1="0" x2="0"
     const isLatest = y.year === thisYear;
     tape += `<line x1="${stripLeft}" y1="${cy.toFixed(1)}" x2="${stripRight}" y2="${cy.toFixed(1)}" stroke="${INK.ink}" stroke-width="0.7" opacity=".08"/>`;
     tape += `<text x="${padX}" y="${(cy + 4).toFixed(1)}" font-size="11.5" font-weight="${isLatest ? 700 : 500}" fill="${isLatest ? INK.ink : INK.soft}" font-family="${MONO}">${y.year}</text>`;
-    tape += `<text x="${W - padX}" y="${(cy + 4).toFixed(1)}" text-anchor="end" font-size="11" font-weight="${isLatest ? 700 : 500}" fill="${isLatest ? INK.red : INK.soft}" font-family="${MONO}">${y.total.toLocaleString('en')}</text>`;
+    tape += `<text x="${W - padX}" y="${(cy + 4).toFixed(1)}" text-anchor="end" font-size="11" font-weight="${isLatest ? 700 : 500}" fill="${isLatest ? INK.g4 : INK.soft}" font-family="${MONO}">${y.total.toLocaleString('en')}</text>`;
 
     y.weeks.forEach((n, wi) => {
       const cx = stripLeft + (wi / 52) * stripW;
       const tip = `<title>${y.year} week ${wi + 1}: ${n.toLocaleString('en')}</title>`;
       if (n === 0) {
-        tape += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="1.15" fill="${INK.ink}" opacity=".13">${tip}</circle>`;
+        tape += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="1.2" fill="${INK.ink}" opacity=".13">${tip}</circle>`;
         return;
       }
       const norm = Math.min(1, Math.log1p(n) / Math.log1p(wkCap));
-      const r = 1.65 + norm * 3.55;
-      const ink = n >= wkRed ? INK.red : n >= wkTeal ? INK.teal : INK.ink;
-      const op = n >= wkRed ? 0.92 : n >= wkTeal ? 0.88 : (0.52 + norm * 0.34);
+      const r = 2.0 + norm * 3.15;
+      const fill = n >= wkL4 ? INK.g4 : n >= wkL3 ? INK.g3 : n >= wkL2 ? INK.g2 : INK.g1;
       if (n >= wkMega) {
-        tape += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(r + 1.4).toFixed(2)}" fill="none" stroke="${INK.red}" stroke-width="0.95" opacity=".48"/>`;
+        tape += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${(r + 1.45).toFixed(2)}" fill="none" stroke="${INK.g3}" stroke-width="0.95" opacity=".55"/>`;
       }
-      tape += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${r.toFixed(2)}" fill="${ink}" opacity="${op.toFixed(2)}">${tip}</circle>`;
+      tape += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${r.toFixed(2)}" fill="${fill}" opacity=".95">${tip}</circle>`;
       if (n >= wkMega) {
-        tape += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="1.6" fill="${INK.amber}" opacity=".95"/>`;
+        tape += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="1.55" fill="${INK.gSpark}" opacity=".95"/>`;
       }
     });
   });
 
-  // Section 2: Rolling 365 days, day by day as halftone matrix
-  const radii = [1.2, 2.15, 3.15, 4.1, 4.85];
-  const fills = [INK.ink, INK.ink, INK.ink, INK.teal, INK.red];
-  const opacities = [0.13, 0.42, 0.78, 0.90, 0.92];
+  // Section 2: Rolling 365 days, day by day as GitHub-green halftone matrix
+  const radii = [1.25, 2.55, 3.45, 4.2, 4.85];
+  const fills = [INK.ink, INK.g1, INK.g2, INK.g3, INK.g4];
+  const opacities = [0.13, 0.95, 0.95, 0.96, 0.98];
   let dots = '', peaks = '';
   rollWeeks.forEach((w, wi) => {
     w.contributionDays.forEach((d) => {
@@ -271,8 +276,8 @@ const crtGrad = (id = 'crt') => `<linearGradient id="${id}" x1="0" y1="0" x2="0"
       const t = `<title>${d.contributionCount.toLocaleString('en')} on ${d.date}</title>`;
       dots += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${radii[L].toFixed(2)}" fill="${fills[L]}" opacity="${opacities[L]}">${t}</circle>`;
       if (d.contributionCount >= tPeak) {
-        peaks += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="6.3" fill="none" stroke="${INK.red}" stroke-width="0.9" opacity=".5"/>`;
-        peaks += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="1.75" fill="${INK.amber}" opacity=".95"><animate attributeName="opacity" values=".95;.45;.95" dur="2.8s" begin="${((wi % 7) * 0.35).toFixed(1)}s" repeatCount="indefinite"/></circle>`;
+        peaks += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="6.25" fill="none" stroke="${INK.g3}" stroke-width="0.95" opacity=".55"/>`;
+        peaks += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="1.7" fill="${INK.gSpark}" opacity=".95"><animate attributeName="opacity" values=".95;.45;.95" dur="2.8s" begin="${((wi % 7) * 0.35).toFixed(1)}s" repeatCount="indefinite"/></circle>`;
       }
     });
   });
@@ -320,9 +325,9 @@ const crtGrad = (id = 'crt') => `<linearGradient id="${id}" x1="0" y1="0" x2="0"
     ${paperPattern('tp-dot')}
     <clipPath id="tp-grid"><rect x="${gridLeft - 6}" y="${gridTop - 6}" width="${gridW + 12}" height="${(7 * P + 12).toFixed(1)}" rx="4"/></clipPath>
     <linearGradient id="tp-head" x1="0" x2="1" y1="0" y2="0">
-      <stop offset="0" stop-color="${INK.amber}" stop-opacity="0"/>
-      <stop offset=".85" stop-color="${INK.amber}" stop-opacity=".15"/>
-      <stop offset="1" stop-color="${INK.red}" stop-opacity=".28"/>
+      <stop offset="0" stop-color="${INK.g1}" stop-opacity="0"/>
+      <stop offset=".85" stop-color="${INK.g2}" stop-opacity=".14"/>
+      <stop offset="1" stop-color="${INK.g3}" stop-opacity=".28"/>
     </linearGradient>
   </defs>
 
@@ -333,12 +338,12 @@ const crtGrad = (id = 'crt') => `<linearGradient id="${id}" x1="0" y1="0" x2="0"
   <!-- Editorial Header -->
   <text x="${padX}" y="38" font-size="21" font-style="italic" fill="${INK.ink}" font-family="${SERIF}">the tape</text>
   <text x="112" y="37" font-size="11.5" fill="${INK.soft}" font-family="${MONO}">every year since ${FIRST_YEAR}</text>
-  <text x="${W - padX}" y="37" text-anchor="end" font-size="12.5" font-weight="600" fill="${INK.red}" font-family="${MONO}">${allTime.toLocaleString('en')} contributions</text>
+  <text x="${W - padX}" y="37" text-anchor="end" font-size="12.5" font-weight="700" fill="${INK.g4}" font-family="${MONO}">${allTime.toLocaleString('en')} contributions</text>
   <line x1="${padX}" y1="50" x2="${W - padX}" y2="50" stroke="${INK.ink}" stroke-width="1" opacity=".16"/>
 
   <!-- Section 1: Yearly Weekly Strips -->
   <text x="${padX}" y="68" font-size="9" letter-spacing="0.8" fill="${INK.soft}" font-family="${MONO}">ONE DOT PER WEEK · ${FIRST_YEAR}–${thisYear}</text>
-  <text x="${W - padX}" y="68" text-anchor="end" font-size="9" fill="${INK.soft}" opacity=".78" font-family="${MONO}">log-scaled · active bursts in teal &amp; coral</text>
+  <text x="${W - padX}" y="68" text-anchor="end" font-size="9" fill="${INK.soft}" opacity=".78" font-family="${MONO}">log-scaled · deeper green = heavier week</text>
   ${tape}
 
   <!-- Section 2: Rolling 365-Day Halftone Grid -->
@@ -352,7 +357,7 @@ const crtGrad = (id = 'crt') => `<linearGradient id="${id}" x1="0" y1="0" x2="0"
   <g clip-path="url(#tp-grid)">
     <g>
       <rect x="${gridLeft - 36}" y="${gridTop - 4}" width="26" height="${(7 * P + 8).toFixed(1)}" fill="url(#tp-head)"/>
-      <line x1="${gridLeft - 10}" y1="${gridTop - 4}" x2="${gridLeft - 10}" y2="${(gridBottom + 4).toFixed(1)}" stroke="${INK.red}" stroke-width="1" opacity=".35"/>
+      <line x1="${gridLeft - 10}" y1="${gridTop - 4}" x2="${gridLeft - 10}" y2="${(gridBottom + 4).toFixed(1)}" stroke="${INK.g3}" stroke-width="1" opacity=".36"/>
       <animateTransform attributeName="transform" type="translate" from="0 0" to="${Math.ceil(gridW + 56)} 0" dur="10s" repeatCount="indefinite"/>
     </g>
   </g>
