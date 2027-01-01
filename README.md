@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://comreton.com">
-    <img src="./assets/banner.svg?v=2026123110" alt="comreton, Mrigesh Thakur" width="100%">
+    <img src="./assets/banner.svg?v=2027010111" alt="comreton, Mrigesh Thakur" width="100%">
   </a>
 </p>
 
@@ -27,7 +27,7 @@ Everything I have built over the last five years, including the six startups tha
 </p>
 
 <p align="center">
-  <img alt="registers: 14,770 contributions, 10,704 commits, 1,378 pull requests, 73 reviews, 214 repos, 1,774d daily streak" src="./assets/registers.svg?v=2026123110" width="100%">
+  <img alt="registers: 14,770 contributions, 10,704 commits, 1,378 pull requests, 73 reviews, 214 repos, 1,774d daily streak" src="./assets/registers.svg?v=2027010111" width="100%">
 </p>
 
 ---
@@ -85,17 +85,17 @@ People sometimes ask why I keep building on top of a good job, especially now in
 ### the tape
 
 <p align="center">
-  <img alt="daily streak: 1,774 days active since Feb 19, 2022; longest streak 1,774 days; 10,167 contributions in the last 365 days" src="./assets/streak.svg?v=2026123110" width="100%">
+  <img alt="daily streak: 1,774 days active since Feb 19, 2022; longest streak 1,774 days; 10,167 contributions in the last 365 days" src="./assets/streak.svg?v=2027010111" width="100%">
 </p>
 
 <p align="center">
-  <img alt="what the work is made of: 10,704 commits, 1,378 pull requests, 73 reviews, 821 issues, 214 repos" src="./assets/radar.svg?v=2026123110" width="49%">
-  <img alt="most used languages: JS 41.3%, TS 20.0%, Python 14.4%, HTML 10.9%, CSS 6.6%, Rust 4.9%, plus Java and C++ at work and in Brian2" src="./assets/languages.svg?v=2026123110" width="49%">
+  <img alt="what the work is made of: 10,704 commits, 1,378 pull requests, 73 reviews, 821 issues, 214 repos" src="./assets/radar.svg?v=2027010111" width="49%">
+  <img alt="most used languages: JS 41.3%, TS 20.0%, Python 14.4%, HTML 10.9%, CSS 6.6%, Rust 4.9%, plus Java and C++ at work and in Brian2" src="./assets/languages.svg?v=2027010111" width="49%">
 </p>
 
 <p align="center">
   <a href="https://comreton.com/tape" title="Open interactive tape on comreton.com/tape to hover any day">
-    <img alt="every contribution since 2021, printed as a GitHub-green halftone tape" src="./assets/contributions.svg?v=2026123110" width="100%">
+    <img alt="every contribution since 2021, printed as a GitHub-green halftone tape" src="./assets/contributions.svg?v=2027010111" width="100%">
   </a>
 </p>
 
@@ -111,7 +111,7 @@ People sometimes ask why I keep building on top of a good job, especially now in
   </picture>
 </p>
 <p align="center">
-  <img alt="a manga lover, which is why PanelSummary turns PDFs into it" src="./assets/manga.svg?v=2026123110" width="49%">
+  <img alt="a manga lover, which is why PanelSummary turns PDFs into it" src="./assets/manga.svg?v=2027010111" width="49%">
 </p>
 </details>
 
